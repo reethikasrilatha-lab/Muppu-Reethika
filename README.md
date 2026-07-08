@@ -3,7 +3,7 @@
 A simple, responsive stopwatch web app built using HTML, CSS, and JavaScript.
 
 ## 🔗 Live Demo
-https://reethikasrilatha-lab.github.io/Stop-Watch
+https://reethikasrilatha-lab.github.io/stop-Watch
 <!-- update this link once GitHub Pages is enabled -->
 
 ## 📌 Features
